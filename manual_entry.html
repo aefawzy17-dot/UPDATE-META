@@ -66,10 +66,34 @@ td.num{direction:ltr;text-align:left}
     </div>
     <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
       <span class="db-pill" id="dbStatus">جاري تحميل بيانات الأوردرات...</span>
+      <button type="button" id="btnTogglePlan" class="back-link" style="border-color:var(--acc);color:var(--acc)">🔄 تحديث الأوردرات</button>
       <a class="back-link" href="index.html">← العودة للداشبورد</a>
     </div>
   </div>
   <div style="height:14px"></div>
+
+  <div id="planPanel" class="card" style="display:none;border-color:var(--acc)">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+      <strong>🔄 تحديث الأوردرات الجديدة (Master Plan)</strong>
+      <button type="button" id="btnClosePlan" style="padding:4px 10px;font-size:.8rem">إغلاق ✕</button>
+    </div>
+    <p class="sub" style="margin-bottom:12px">ارفع شيت الماستر بلان (<code>.xlsx</code> أو <code>.csv</code>) أو الصق الجدول مباشرة، وهيتم دمج الأوردرات الجديدة وتظهر فوراً في البحث.</p>
+    <input type="file" id="planFileInput" accept=".xlsx,.xls,.csv" style="display:none">
+    <div class="row" style="margin-top:0">
+      <button type="button" class="pri" id="btnPickPlanFile">📂 اختيار ملف Excel / CSV</button>
+      <button type="button" id="btnPasteToggle">📋 لصق بيانات CSV / جدول</button>
+      <button type="button" id="btnDownloadCatalog" title="تنزيل ملف orders_catalog.js المحدّث للرفع على GitHub">💾 تنزيل orders_catalog.js</button>
+      <button type="button" id="btnClearPlanOverride" class="danger">🗑️ مسح التحديث المحلي</button>
+    </div>
+    <div id="planPasteWrap" style="display:none;margin-top:12px">
+      <label for="planPasteBox">الصق بيانات الـ CSV أو انسخ الجدول من Excel هنا (شامل صف العناوين W.O.)</label>
+      <textarea id="planPasteBox" class="en" rows="6" style="width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:.8rem" placeholder="W.O.,Batches,TDS No.,Customer,..."></textarea>
+      <div class="row" style="margin-top:8px">
+        <button type="button" class="pri" id="btnApplyPaste">✅ تحديث من البيانات الملصقة</button>
+      </div>
+    </div>
+    <div id="planMsg" class="msg" style="margin-top:10px" role="status"></div>
+  </div>
 
   <div class="card">
     <div class="grid">
@@ -88,7 +112,7 @@ td.num{direction:ltr;text-align:left}
       <div><label for="shape">شكل الموصل</label><select id="shape"><option>Circular</option><option>Compacted</option><option>Sector</option></select></div>
       <div><label for="cores">عدد الكورات</label><input id="cores" type="number" min="1" class="en"></div>
       <div><label for="recv">كارت الاستلام</label><input id="recv" class="en"></div>
-      <div><label for="drum">رقم الدرام</label><input id="drum" class="en" placeholder="Z-149"></div>
+      <div><label for="drum">رقم الدرام</label><input id="drum" class="en" placeholder="Z-149" autocomplete="off" style="text-transform:uppercase"></div>
       <div><label for="length">الطول (م)</label><input id="length" type="number" min="0" step="any" class="en"></div>
     </div>
     <div id="woPreview" class="wo-preview" aria-live="polite"></div>
@@ -116,13 +140,16 @@ td.num{direction:ltr;text-align:left}
   </div>
 </div>
 
-<script src="wo_voltage.js?v=20261129_074114"></script>
-<script src="metals_data.js?v=20261129_074114"></script>
-<script src="orders_catalog.js?v=20261129_074114"></script>
+<script src="xlsx.full.min.js"></script>
+<script src="papaparse.min.js"></script>
+<script src="wo_voltage.js?v=20261129_094200"></script>
+<script src="metals_data.js?v=20261104_091700"></script>
+<script src="orders_catalog.js?v=20261125_083200"></script>
 <script>
 var MACHINES=['RS01','RS02','RS03','RS04','RS05','RS06','CS01','CS02','DS01','CN'];
 var HEAD=['Record #','Order No','Operation','Machine','Send Card','Receive Card','Take-Up Drum','Conductor Metal','Size (mm²)','Conductor Shape','Stranding Angle','Cores Count','Length (m)','Weight (Ton)','CU','AL','Operator Code / Name','Shift Code','Logged By','Registration Date'];
-var KEY='metals_manual_entries_v1', PKEY='metals_manual_prefs_v1';
+var KEY='metals_manual_entries_v1', PKEY='metals_manual_prefs_v1', CKEY='metals_orders_catalog_override';
+var CATEGORY_TO_CODE={'low voltage':'LV','l.v':'LV','l.v.':'LV','lv':'LV','medium voltage':'MV','medium viltage':'MV','m.v':'MV','m.v.':'MV','mv':'MV','high voltage':'HV','h.v':'HV','h.v.':'HV','hv':'HV','control cables':'CC','c.c':'CC','c.c.':'CC','cc':'CC','building wires':'BC','b.w':'BC','b.w.':'BC','bc':'BC','bare copper':'BARE','air copper':'BARE','bare':'BARE','overhead':'OH','o.h.l':'OH','o.h.l.':'OH','ohl':'OH','oh':'OH','solar':'SOLAR','solid':'SOLID','telecom':'TC','tc':'TC','instrumentation':'IC','ic':'IC'};
 var PREFIX_CUSTOMERS={'1279/25':'Energya Stock','1385/26':'السويدي اليكتريك','1713/26':'VLG RO S.R.L.','177/26':'Faber Kabel','1778/26':'Faber Kabel','1789/26':'Mehta Electricals - Kenya','1868/26':'السويدي كابلز','1872/26':'السويدي كابلز','809/26':'السويدي كابلز','1101/26':'Energya Cables','1264/26':'Eland Cables','1446/26':'Energya Cables','1547/26':'Energya Cables','1553/26':'Energya Cables','1594/26':'Energya Cables','1745/26':'Energya Cables','1772/26':'Energya Cables','1948/26':'Al Marasem','1348/26':'Hitachi Energy','1546/26':'Faber Kabel','1860/26':'Faber Kabel','1463/26':'Cleveland Cables Company','1714/26':'INSELL','1835/26':'INSELL','1938/26':'Sadacavi','1560/26':'Eland Cables','1560/25':'Energya Cables','1766/26':'Energya Cables','1990/26':'Energya Cables','1993/26':'Energya Cables','2167/26':'Energya Cables','2024/26':'Energya Cables','1857/26':'Energya Cables','1830/26':'Energya Cables','1884/26':'Energya Cables','1954/26':'Energya Cables','1628/26':'Energya Cables'};
 var VOLT_NAMES={LV:'Low Voltage',MV:'Medium Voltage',HV:'High Voltage',CC:'Control Cables',BC:'Building Wires',OH:'Overhead',TC:'Telecom',IC:'Instrumentation',BARE:'Bare Copper',SOLAR:'Solar',SOLID:'Solid'};
 var rows=[], prefs={ops:[]}, ordersIndex={}, allOrderKeys=[], lastAutoFilledWo='';
@@ -228,24 +255,25 @@ function buildOrdersIndex(){
     ordersIndex[key].fromPlan=true;
   });
 
-  if(typeof ORDERS_CATALOG!=='undefined'&&ORDERS_CATALOG){
-    Object.keys(ORDERS_CATALOG).forEach(function(wo){
-      var key=String(wo).replace(/\s+/g,' ').trim();
-      var cat=ORDERS_CATALOG[wo];
-      if(!key||!cat) return;
-      if(!ordersIndex[key]){
-        ordersIndex[key]={workorder:key,size:'-',material:'',familyid:cat.voltage||'',cable:'',cores:'',customer:'-',machines:[],totalMeters:0,s1:0,s2:0,s3:0,lastDate:'',lastDateIso:'',operation:'Stranding',records:0,fromPlanOnly:true};
-      }
-      var o=ordersIndex[key];
-      if(cat.voltage){o.voltage=cat.voltage;o.fromPlan=true;}
-      if(cat.size&&(o.size==='-'||!o.size)) o.size=cat.size;
-      if(cat.metal&&!o.material) o.material=cat.metal;
-      if(cat.cores&&!o.cores) o.cores=cat.cores;
-      if(cat.customer&&(!o.customer||o.customer==='-')) o.customer=cat.customer;
-      if(cat.cable&&!o.cable) o.cable=cat.cable;
-      if(cat.plannedKm!=null) o.plannedKm=cat.plannedKm;
-    });
-  }
+  var baseCat=(typeof ORDERS_CATALOG!=='undefined'&&ORDERS_CATALOG)?ORDERS_CATALOG:{};
+  var savedCat=load(CKEY,null);
+  var mergedCat=Object.assign({},baseCat,savedCat||{});
+  Object.keys(mergedCat).forEach(function(wo){
+    var key=String(wo).replace(/\s+/g,' ').trim();
+    var cat=mergedCat[wo];
+    if(!key||!cat) return;
+    if(!ordersIndex[key]){
+      ordersIndex[key]={workorder:key,size:'-',material:'',familyid:cat.voltage||'',cable:'',cores:'',customer:'-',machines:[],totalMeters:0,s1:0,s2:0,s3:0,lastDate:'',lastDateIso:'',operation:'Stranding',records:0,fromPlanOnly:true};
+    }
+    var o=ordersIndex[key];
+    if(cat.voltage){o.voltage=cat.voltage;o.fromPlan=true;vMap[key]=cat.voltage;}
+    if(cat.size&&(o.size==='-'||!o.size)) o.size=cat.size;
+    if(cat.metal&&!o.material) o.material=cat.metal;
+    if(cat.cores&&!o.cores) o.cores=cat.cores;
+    if(cat.customer&&(!o.customer||o.customer==='-')) o.customer=cat.customer;
+    if(cat.cable&&!o.cable) o.cable=cat.cable;
+    if(cat.plannedKm!=null) o.plannedKm=cat.plannedKm;
+  });
 
   Object.keys(ordersIndex).forEach(function(wo){
     var o=ordersIndex[wo];
@@ -263,7 +291,8 @@ function buildOrdersIndex(){
   allOrderKeys=Object.keys(ordersIndex).sort();
   var prodCount=allOrderKeys.filter(function(k){return ordersIndex[k].records>0}).length;
   var planCount=Object.keys(vMap).length;
-  $('dbStatus').textContent='📦 '+prodCount.toLocaleString()+' أوردر إنتاج | '+planCount.toLocaleString()+' بالماستر بلان';
+  var localExtra=savedCat?Object.keys(savedCat).length:0;
+  $('dbStatus').textContent='📦 '+prodCount.toLocaleString()+' أوردر إنتاج | '+planCount.toLocaleString()+' بالماستر بلان'+(localExtra?' (+'+localExtra.toLocaleString()+' محدث محلياً)':'');
   $('woList').innerHTML=allOrderKeys.map(function(k){return '<option value="'+esc(k)+'">'}).join('');
 }
 
@@ -354,6 +383,24 @@ function render(){
 }
 function opList(){$('opList').innerHTML=prefs.ops.map(function(o){return '<option value="'+esc(o)+'">'}).join('')}
 
+var AR_TO_EN_MAP={'ض':'Q','ص':'W','ث':'E','ق':'R','ف':'T','غ':'Y','ع':'U','ه':'I','خ':'O','ح':'P','ش':'A','س':'S','ي':'D','ب':'F','ل':'G','ا':'H','أ':'H','إ':'Y','آ':'N','ت':'J','ن':'K','م':'L','ئ':'Z','ء':'X','ؤ':'C','ر':'V','ى':'N','ة':'M','ذ':'`','ظ':'/'};
+function forceEnUpperDrum(v){
+  var s=String(v||'');
+  s=s.replace(/[\u0660-\u0669]/g,function(d){return String.fromCharCode(d.charCodeAt(0)-0x0660+48)});
+  s=s.replace(/[\u06F0-\u06F9]/g,function(d){return String.fromCharCode(d.charCodeAt(0)-0x06F0+48)});
+  s=s.replace(/لا|لآ|لأ|لإ/g,'B');
+  s=s.replace(/[^\x00-\x7F]/g,function(ch){return AR_TO_EN_MAP[ch]||ch});
+  return s.toUpperCase();
+}
+$('drum').addEventListener('input',function(){
+  var pos=this.selectionStart, before=this.value, after=forceEnUpperDrum(before);
+  if(after!==before){
+    var diff=before.length-after.length;
+    this.value=after;
+    if(pos!=null){var p=Math.max(0,pos-diff);try{this.setSelectionRange(p,p)}catch(e){}}
+  }
+});
+
 $('order').addEventListener('input',function(){renderOrderPreview(this.value,true)});
 $('order').addEventListener('change',function(){renderOrderPreview(this.value,true)});
 $('woPreview').addEventListener('click',function(e){
@@ -376,7 +423,7 @@ $('add').onclick=function(){
   var found=lookupOrder(wo).exact;
   var r={date:$('date').value,shift:$('shift').value,machine:$('machine').value,operator:$('operator').value.trim(),logger:$('logger').value.trim(),
     order:wo,voltage:found?found.voltage:'-',operation:$('operation').value,size:$('size').value.trim(),metal:$('metal').value,shape:$('shape').value,
-    cores:$('cores').value,length:parseFloat($('length').value),weight:0,drum:$('drum').value.trim(),recv:$('recv').value.trim(),send:''};
+    cores:$('cores').value,length:parseFloat($('length').value),weight:0,drum:forceEnUpperDrum($('drum').value).trim(),recv:$('recv').value.trim(),send:''};
   if(!r.date) return say('اختار التاريخ.','bad');
   if(!r.order) return say('اكتب رقم أمر الشغل.','bad');
   if(!(r.length>0)) return say('اكتب الطول بالمتر (أكبر من صفر).','bad');
@@ -387,9 +434,8 @@ $('add').onclick=function(){
   prefs.operator=r.operator;prefs.logger=r.logger;prefs.machine=r.machine;prefs.shift=r.shift;
   var ok=save(KEY,rows)&&save(PKEY,prefs);
   opList();render();
-  ['order','size','cores','recv','drum','length'].forEach(function(id){$(id).value=''});
-  lastAutoFilledWo='';renderOrderPreview('',false);
-  $('order').focus();
+  ['recv','drum','length'].forEach(function(id){$(id).value=''});
+  $('recv').focus();
   say(ok?'اتحفظ السجل رقم '+r.id+'.':'اتضاف السجل لكن المتصفح رفض الحفظ. نزّل الـ CSV دلوقتي.',ok?'ok':'bad');
 };
 $('clearForm').onclick=function(){['order','size','cores','recv','drum','length'].forEach(function(id){$(id).value=''});lastAutoFilledWo='';renderOrderPreview('',false);say('')};
@@ -414,6 +460,188 @@ $('export').onclick=function(){
   a.download='Cable_Production_Records_manual_'+today()+'.csv';
   document.body.appendChild(a);a.click();a.remove();
   say('اتنزّل الملف. اسحبه على الداشبورد.','ok');
+};
+
+function planSay(t,c){var m=$('planMsg');m.textContent=t;m.className='msg '+(c||'')}
+function inferVoltFromText(v){
+  var s=String(v||'').toUpperCase();
+  if(/38\/66|66\s*KV|110\s*KV|130\/230|230\s*KV|26\/45/.test(s)) return 'HV';
+  if(/6\.35\/11|6\/10|8\.7\/15|12\/20|12\.7\/22|18\/30|19\/33|20\.8\/36|3\.6\/6|11\s*KV|33\s*KV/.test(s)) return 'MV';
+  if(/0\.6\/1|450\/750|300\/500|1\.8\/3|1\.9\/3\.3/.test(s)) return 'LV';
+  if(/1\.5\/1\.5/.test(s)) return 'SOLAR';
+  return '';
+}
+function normMetal(m){
+  var s=String(m||'').trim().toUpperCase();
+  if(!s) return '';
+  if(s.indexOf('AL')===0) return 'AL';
+  if(s.indexOf('CU')>=0) return 'CU';
+  return '';
+}
+function normCores(c){
+  var s=String(c||'').trim();
+  if(!s) return '';
+  var m=s.match(/^(\d+)/);
+  return m?m[1]:s;
+}
+function parseRowsToCatalog(rows2d,out){
+  if(!Array.isArray(rows2d)||rows2d.length<2) return 0;
+  var hdrIdx=-1, col={};
+  for(var r=0;r<Math.min(10,rows2d.length);r++){
+    var names=(rows2d[r]||[]).map(function(x){return String(x==null?'':x).replace(/\s+/g,' ').trim().toLowerCase()});
+    var woIdx=-1;
+    ['w.o.','w.o','wo','order no','work order'].forEach(function(k){if(woIdx<0)woIdx=names.indexOf(k)});
+    if(woIdx>=0){
+      hdrIdx=r;
+      var findCol=function(cands){for(var i=0;i<cands.length;i++){var idx=names.indexOf(cands[i]);if(idx>=0)return idx}return -1};
+      col={
+        wo:woIdx,
+        cat:findCol(['cable category','family','sub cat.','category']),
+        volt:findCol(['volt','voltage']),
+        size:findCol(['phase csa','size','size (mm²)','csa']),
+        metal:findCol(['metal','conductor metal','material']),
+        cores:findCol(['no. of cores','cores','cores count']),
+        cust:findCol(['customer','client']),
+        desc:findCol(['desc','description','cable spec','cable']),
+        qty:findCol(['planned qty (km)','planned qty(km)','planned qty','planned'])
+      };
+      break;
+    }
+  }
+  if(hdrIdx<0) return 0;
+  var count=0;
+  for(var i=hdrIdx+1;i<rows2d.length;i++){
+    var row=rows2d[i];
+    if(!row||!row.length) continue;
+    var wo=String(row[col.wo]==null?'':row[col.wo]).replace(/\s+/g,' ').trim();
+    if(!/^\d{1,5}\/\d{2}\/\d{1,3}/.test(wo)) continue;
+    var rawCat=col.cat>=0?String(row[col.cat]==null?'':row[col.cat]).replace(/\s+/g,' ').trim().toLowerCase():'';
+    var rawVolt=col.volt>=0?String(row[col.volt]==null?'':row[col.volt]).trim():'';
+    var vCode=CATEGORY_TO_CODE[rawCat]||inferVoltFromText(rawVolt)||'';
+    var desc=col.desc>=0?String(row[col.desc]==null?'':row[col.desc]).trim():'';
+    var rawSize=col.size>=0?String(row[col.size]==null?'':row[col.size]).trim():'';
+    var sz=cleanSize(rawSize,desc);
+    var metal=col.metal>=0?normMetal(row[col.metal]):'';
+    var cores=col.cores>=0?normCores(row[col.cores]):extractCores(desc);
+    var cust=col.cust>=0?String(row[col.cust]==null?'':row[col.cust]).trim():'';
+    var qtyRaw=col.qty>=0?parseFloat(row[col.qty]):NaN;
+    var prev=out[wo]||{};
+    out[wo]={
+      voltage:vCode||prev.voltage||'',
+      size:(sz&&sz!=='-')?sz:(prev.size||''),
+      metal:metal||prev.metal||'',
+      cores:cores||prev.cores||'',
+      customer:cust||prev.customer||'',
+      cable:desc||prev.cable||'',
+      plannedKm:!isNaN(qtyRaw)?qtyRaw:(prev.plannedKm!=null?prev.plannedKm:null)
+    };
+    count++;
+  }
+  return count;
+}
+function applyCatalogUpdate(parsed){
+  var keys=Object.keys(parsed);
+  if(!keys.length) return planSay('لم يتم العثور على أوردرات صالحة. تأكد إن أول صف فيه عمود W.O.','bad');
+  var existing=load(CKEY,{})||{};
+  var baseCat=(typeof ORDERS_CATALOG!=='undefined'&&ORDERS_CATALOG)?ORDERS_CATALOG:{};
+  var newCount=0;
+  keys.forEach(function(k){
+    if(!existing[k]&&!baseCat[k]&&!ordersIndex[k]) newCount++;
+    existing[k]=parsed[k];
+  });
+  var ok=save(CKEY,existing);
+  buildOrdersIndex();
+  if($('order').value.trim()) renderOrderPreview($('order').value,true);
+  planSay((ok?'✅ ':'⚠️ ')+'تم قراءة '+keys.length.toLocaleString()+' أوردر ('+newCount.toLocaleString()+' أوردر جديد) وتحديث البحث فوراً!'+(ok?'':' (المتصفح لم يحفظ محلياً)'),ok?'ok':'bad');
+}
+
+$('btnTogglePlan').onclick=function(){
+  var p=$('planPanel');
+  p.style.display=p.style.display==='none'?'block':'none';
+};
+$('btnClosePlan').onclick=function(){$('planPanel').style.display='none'};
+$('btnPasteToggle').onclick=function(){
+  var w=$('planPasteWrap');
+  w.style.display=w.style.display==='none'?'block':'none';
+  if(w.style.display==='block') $('planPasteBox').focus();
+};
+$('btnPickPlanFile').onclick=function(){$('planFileInput').click()};
+$('planFileInput').onchange=function(e){
+  var file=e.target.files&&e.target.files[0];
+  if(!file) return;
+  planSay('جاري قراءة الملف '+file.name+'...');
+  var isCsv=/\.csv$/i.test(file.name);
+  if(isCsv&&typeof Papa!=='undefined'){
+    Papa.parse(file,{
+      skipEmptyLines:true,
+      complete:function(res){
+        var out={};
+        parseRowsToCatalog(res.data||[],out);
+        applyCatalogUpdate(out);
+      },
+      error:function(err){planSay('خطأ في قراءة الـ CSV: '+(err&&err.message||err),'bad')}
+    });
+  }else if(typeof XLSX!=='undefined'){
+    var reader=new FileReader();
+    reader.onload=function(ev){
+      try{
+        var wb=XLSX.read(new Uint8Array(ev.target.result),{type:'array'});
+        var out={};
+        wb.SheetNames.forEach(function(name){
+          var ws=wb.Sheets[name];
+          var data=XLSX.utils.sheet_to_json(ws,{header:1,defval:''});
+          parseRowsToCatalog(data,out);
+        });
+        applyCatalogUpdate(out);
+      }catch(err){planSay('خطأ في قراءة ملف الإكسل: '+(err&&err.message||err),'bad')}
+    };
+    reader.readAsArrayBuffer(file);
+  }else{
+    planSay('مكتبة قراءة الإكسل غير محملة. استخدم «لصق بيانات CSV».','bad');
+  }
+  e.target.value='';
+};
+$('btnApplyPaste').onclick=function(){
+  var txt=$('planPasteBox').value.trim();
+  if(!txt) return planSay('الصق البيانات الأول.','bad');
+  var out={};
+  if(typeof Papa!=='undefined'){
+    var res=Papa.parse(txt,{skipEmptyLines:true});
+    parseRowsToCatalog(res.data||[],out);
+  }else{
+    var sep=txt.indexOf('\t')>=0?'\t':',';
+    var data=txt.split(/\r?\n/).map(function(l){return l.split(sep)});
+    parseRowsToCatalog(data,out);
+  }
+  applyCatalogUpdate(out);
+};
+$('btnDownloadCatalog').onclick=function(){
+  var baseCat=(typeof ORDERS_CATALOG!=='undefined'&&ORDERS_CATALOG)?ORDERS_CATALOG:{};
+  var savedCat=load(CKEY,{})||{};
+  var merged=Object.assign({},baseCat,savedCat);
+  var keys=Object.keys(merged).sort();
+  if(!keys.length) return planSay('مفيش بيانات تتنزّل.','bad');
+  var ordered={};
+  keys.forEach(function(k){ordered[k]=merged[k]});
+  var js='// Orders catalog ('+keys.length+' orders) for manual_entry.html & index.html\n'+
+    'var ORDERS_CATALOG = '+JSON.stringify(ordered,null,4)+';\n\n'+
+    '(function(){\n  if(typeof WO_VOLTAGE_MAP==="undefined"||!WO_VOLTAGE_MAP) return;\n'+
+    '  for(var wo in ORDERS_CATALOG){\n    if(ORDERS_CATALOG[wo]&&ORDERS_CATALOG[wo].voltage){\n'+
+    '      WO_VOLTAGE_MAP[wo]=ORDERS_CATALOG[wo].voltage;\n    }\n  }\n})();\n';
+  var blob=new Blob([js],{type:'application/javascript;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='orders_catalog.js';
+  document.body.appendChild(a);a.click();a.remove();
+  planSay('💾 تم تنزيل orders_catalog.js ('+keys.length.toLocaleString()+' أوردر).','ok');
+};
+$('btnClearPlanOverride').onclick=function(){
+  if(!load(CKEY,null)) return planSay('مفيش تحديث محلي محفوظ حالياً.');
+  if(confirm('هتمسح التحديث المحلي للأوردرات وترجع للنسخة الأساسية؟')){
+    try{localStorage.removeItem(CKEY)}catch(e){}
+    buildOrdersIndex();
+    if($('order').value.trim()) renderOrderPreview($('order').value,false);
+    planSay('تم مسح التحديث المحلي والرجوع للنسخة الأساسية.','ok');
+  }
 };
 
 (function init(){
