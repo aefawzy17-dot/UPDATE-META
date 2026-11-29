@@ -70186,7 +70186,6 @@
     "operator": ""
   },
   {
-    "id": 3695,
     "workorder": "1860/26/03",
     "joborder": "1860/26/03/STD/1",
     "label_no": "1860/26/03/STD/17245",
@@ -70197,15 +70196,15 @@
     "drumno": "Z-120",
     "length": 4800,
     "weight": 3411,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "1",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3695
   },
   {
-    "id": 3696,
     "workorder": "1860/26/03",
     "joborder": "1860/26/03/STD/1",
     "label_no": "1860/26/03/STD/17247",
@@ -70216,15 +70215,15 @@
     "drumno": "Z-259",
     "length": 6300,
     "weight": 4477,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "1",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3696
   },
   {
-    "id": 3697,
     "workorder": "1860/26/03",
     "joborder": "1860/26/03/STD/1",
     "label_no": "1860/26/03/STD/17248",
@@ -70235,15 +70234,15 @@
     "drumno": "ZC-32",
     "length": 4200,
     "weight": 2985,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "1",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3697
   },
   {
-    "id": 3698,
     "workorder": "1546/26/17",
     "joborder": "1546/26/17/STD/1",
     "label_no": "1546/26/17/STD/17249",
@@ -70254,15 +70253,15 @@
     "drumno": "T-87",
     "length": 2100,
     "weight": 5319,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "2",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد سامي مصطفي"
+    "operator": "محمد سامي مصطفي",
+    "id": 3698
   },
   {
-    "id": 3699,
     "workorder": "1860/26/03",
     "joborder": "1860/26/03/STD/1",
     "label_no": "1860/26/03/STD/17248",
@@ -70273,15 +70272,15 @@
     "drumno": "ZC-32",
     "length": 1050,
     "weight": 746,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "2",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد سامي مصطفي"
+    "operator": "محمد سامي مصطفي",
+    "id": 3699
   },
   {
-    "id": 3700,
     "workorder": "1546/26/17",
     "joborder": "1546/26/17/STD/1",
     "label_no": "1546/26/17/STD/17249",
@@ -70292,15 +70291,15 @@
     "drumno": "T-87",
     "length": 2100,
     "weight": 5319,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "3",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3700
   },
   {
-    "id": 3701,
     "workorder": "1546/26/17",
     "joborder": "1546/26/17/STD/1",
     "label_no": "1546/26/17/STD/17250",
@@ -70311,15 +70310,15 @@
     "drumno": "WITHOUT",
     "length": 4200,
     "weight": 10638,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "3",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3701
   },
   {
-    "id": 3702,
     "workorder": "1546/26/17",
     "joborder": "1546/26/17/STD/1",
     "label_no": "1546/26/17/STD/17251",
@@ -70330,15 +70329,15 @@
     "drumno": "Z-147",
     "length": 3700,
     "weight": 9371,
-    "customer": "-",
+    "customer": "Faber Kabel",
     "shift": "3",
     "machine": "CN",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3702
   },
   {
-    "id": 3703,
     "workorder": "1714/26/11",
     "joborder": "1714/26/11/STD/1",
     "label_no": "1714/26/11/STD/28226",
@@ -70349,15 +70348,15 @@
     "drumno": "Z-174",
     "length": 800,
     "weight": 319,
-    "customer": "-",
+    "customer": "INSELL",
     "shift": "1",
     "machine": "CS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد امام الشافعي"
+    "operator": "محمد امام الشافعي",
+    "id": 3703
   },
   {
-    "id": 3704,
     "workorder": "1714/26/11",
     "joborder": "1714/26/11/STD/1",
     "label_no": "1714/26/11/STD/28226",
@@ -70368,15 +70367,15 @@
     "drumno": "Z-174",
     "length": 9700,
     "weight": 3877,
-    "customer": "-",
+    "customer": "INSELL",
     "shift": "2",
     "machine": "CS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حمدي صابر"
+    "operator": "محمود حمدي صابر",
+    "id": 3704
   },
   {
-    "id": 3705,
     "workorder": "1714/26/11",
     "joborder": "1714/26/11/STD/1",
     "label_no": "1714/26/11/STD/28240",
@@ -70387,15 +70386,15 @@
     "drumno": "T-12",
     "length": 8000,
     "weight": 3197,
-    "customer": "-",
+    "customer": "INSELL",
     "shift": "3",
     "machine": "CS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3705
   },
   {
-    "id": 3706,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/5952",
@@ -70406,15 +70405,15 @@
     "drumno": "Z-91",
     "length": 4160,
     "weight": 9414,
-    "customer": "-",
+    "customer": "السويدي اليكتريك",
     "shift": "1",
     "machine": "CS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد امام الشافعي"
+    "operator": "محمد امام الشافعي",
+    "id": 3706
   },
   {
-    "id": 3707,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/5951",
@@ -70425,15 +70424,15 @@
     "drumno": "Z-259",
     "length": 10400,
     "weight": 23534,
-    "customer": "-",
+    "customer": "السويدي اليكتريك",
     "shift": "2",
     "machine": "CS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "صلاح عادل عبد النبي"
+    "operator": "صلاح عادل عبد النبي",
+    "id": 3707
   },
   {
-    "id": 3708,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/5953",
@@ -70443,16 +70442,16 @@
     "familyid": "LV",
     "drumno": "WITHOUT",
     "length": 300,
-    "weight": 68,
-    "customer": "-",
+    "weight": 679,
+    "customer": "السويدي اليكتريك",
     "shift": "2",
     "machine": "CS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "صلاح عادل عبد النبي"
+    "operator": "صلاح عادل عبد النبي",
+    "id": 3708
   },
   {
-    "id": 3709,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/5953",
@@ -70463,15 +70462,15 @@
     "drumno": "WITHOUT",
     "length": 7000,
     "weight": 15840,
-    "customer": "-",
+    "customer": "السويدي اليكتريك",
     "shift": "3",
     "machine": "CS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3709
   },
   {
-    "id": 3710,
     "workorder": "2167/26/04",
     "joborder": "2167/26/04/STD/1",
     "label_no": "2167/26/04/STD/26207",
@@ -70481,16 +70480,16 @@
     "familyid": "LV",
     "drumno": "H-90",
     "length": 4750,
-    "weight": 859,
-    "customer": "-",
+    "weight": 1776,
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3710
   },
   {
-    "id": 3711,
     "workorder": "2167/26/05",
     "joborder": "2167/26/05/STD/1",
     "label_no": "2167/26/05/STD/26205",
@@ -70500,16 +70499,16 @@
     "familyid": "LV",
     "drumno": "G-95",
     "length": 10500,
-    "weight": 1898,
-    "customer": "-",
+    "weight": 973,
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3711
   },
   {
-    "id": 3712,
     "workorder": "2167/26/05",
     "joborder": "2167/26/05/STD/1",
     "label_no": "2167/26/05/STD/26206",
@@ -70519,16 +70518,16 @@
     "familyid": "LV",
     "drumno": "G-149",
     "length": 10550,
-    "weight": 1907,
-    "customer": "-",
+    "weight": 978,
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3712
   },
   {
-    "id": 3713,
     "workorder": "2167/26/02",
     "joborder": "2167/26/02/STD/1",
     "label_no": "2167/26/02/STD/26204",
@@ -70538,16 +70537,16 @@
     "familyid": "LV",
     "drumno": "H-18",
     "length": 6300,
-    "weight": 1139,
-    "customer": "-",
+    "weight": 1175,
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3713
   },
   {
-    "id": 3714,
     "workorder": "1560/25/15",
     "joborder": "1560/25/15/STD/1",
     "label_no": "1560/25/15/STD/26210",
@@ -70557,16 +70556,16 @@
     "familyid": "LV",
     "drumno": "G-177",
     "length": 5250,
-    "weight": 3494,
-    "customer": "-",
+    "weight": 3493,
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "عبده علي عبد المعبود"
+    "operator": "عبده علي عبد المعبود",
+    "id": 3714
   },
   {
-    "id": 3715,
     "workorder": "1560/25/13",
     "joborder": "1560/25/13/STD/1",
     "label_no": "1560/25/13/STD/26208",
@@ -70576,16 +70575,16 @@
     "familyid": "LV",
     "drumno": "G-177",
     "length": 10500,
-    "weight": 3386,
-    "customer": "-",
+    "weight": 3385,
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "عبده علي عبد المعبود"
+    "operator": "عبده علي عبد المعبود",
+    "id": 3715
   },
   {
-    "id": 3716,
     "workorder": "1560/25/13",
     "joborder": "1560/25/13/STD/1",
     "label_no": "1560/25/13/STD/26209",
@@ -70595,16 +70594,16 @@
     "familyid": "LV",
     "drumno": "G-25",
     "length": 10500,
-    "weight": 3386,
-    "customer": "-",
+    "weight": 3385,
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "عبده علي عبد المعبود"
+    "operator": "عبده علي عبد المعبود",
+    "id": 3716
   },
   {
-    "id": 3717,
     "workorder": "2167/26/04",
     "joborder": "2167/26/04/STD/1",
     "label_no": "2167/26/04/STD/26207",
@@ -70614,16 +70613,16 @@
     "familyid": "LV",
     "drumno": "H-90",
     "length": 7850,
-    "weight": 2838,
-    "customer": "-",
+    "weight": 2935,
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "عبده علي عبد المعبود"
+    "operator": "عبده علي عبد المعبود",
+    "id": 3717
   },
   {
-    "id": 3718,
     "workorder": "1385/26/11 B4",
     "joborder": "1385/26/11 B4/STD/1",
     "label_no": "1385/26/11 B4/STD/26213",
@@ -70633,16 +70632,16 @@
     "familyid": "LV",
     "drumno": "WITHOUT",
     "length": 4500,
-    "weight": 1162,
-    "customer": "-",
+    "weight": 290,
+    "customer": "السويدي اليكتريك",
     "shift": "3",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3718
   },
   {
-    "id": 3719,
     "workorder": "1938/26/03",
     "joborder": "1938/26/03/STD/1",
     "label_no": "1938/26/03/STD/26211",
@@ -70652,16 +70651,16 @@
     "familyid": "LV",
     "drumno": "G-85",
     "length": 10200,
-    "weight": 95,
-    "customer": "-",
+    "weight": 946,
+    "customer": "Sadacavi",
     "shift": "3",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3719
   },
   {
-    "id": 3720,
     "workorder": "1938/26/03",
     "joborder": "1938/26/03/STD/1",
     "label_no": "1938/26/03/STD/26212",
@@ -70672,15 +70671,15 @@
     "drumno": "H-87",
     "length": 12600,
     "weight": 1168,
-    "customer": "-",
+    "customer": "Sadacavi",
     "shift": "3",
     "machine": "DS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3720
   },
   {
-    "id": 3721,
     "workorder": "1954/26/01",
     "joborder": "1954/26/01/STD/1",
     "label_no": "1954/26/01/STD/3805",
@@ -70691,15 +70690,15 @@
     "drumno": "WITHOUT",
     "length": 1600,
     "weight": 1032,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3721
   },
   {
-    "id": 3722,
     "workorder": "1954/26/01",
     "joborder": "1954/26/01/STD/1",
     "label_no": "1954/26/01/STD/3806",
@@ -70710,15 +70709,15 @@
     "drumno": "T-110",
     "length": 7700,
     "weight": 4965,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3722
   },
   {
-    "id": 3723,
     "workorder": "2024/26/02",
     "joborder": "2024/26/02/STD/1",
     "label_no": "2024/26/02/STD/3806",
@@ -70729,15 +70728,15 @@
     "drumno": "T-110",
     "length": 2800,
     "weight": 1868,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "RS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد السيد محمد"
+    "operator": "محمد السيد محمد",
+    "id": 3723
   },
   {
-    "id": 3724,
     "workorder": "2024/26/02",
     "joborder": "2024/26/02/STD/1",
     "label_no": "2024/26/02/STD/3807",
@@ -70748,15 +70747,15 @@
     "drumno": "SR-102",
     "length": 2700,
     "weight": 1803,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "RS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد السيد محمد"
+    "operator": "محمد السيد محمد",
+    "id": 3724
   },
   {
-    "id": 3725,
     "workorder": "1990/26/02",
     "joborder": "1990/26/02/STD/1",
     "label_no": "1990/26/02/STD/3808",
@@ -70766,16 +70765,16 @@
     "familyid": "LV",
     "drumno": "Z-149",
     "length": 6300,
-    "weight": 16366,
-    "customer": "-",
+    "weight": 16365,
+    "customer": "Energya Cables",
     "shift": "3",
     "machine": "RS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3725
   },
   {
-    "id": 3726,
     "workorder": "1990/26/02",
     "joborder": "1990/26/02/STD/1",
     "label_no": "1990/26/02/STD/3809",
@@ -70785,16 +70784,16 @@
     "familyid": "LV",
     "drumno": "T-13",
     "length": 1000,
-    "weight": 260,
-    "customer": "-",
+    "weight": 2598,
+    "customer": "Energya Cables",
     "shift": "3",
     "machine": "RS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3726
   },
   {
-    "id": 3727,
     "workorder": "1948/26/01",
     "joborder": "1948/26/01/STD/1",
     "label_no": "1948/26/01/STD/3807",
@@ -70805,15 +70804,15 @@
     "drumno": "SR-102",
     "length": 300,
     "weight": 581,
-    "customer": "-",
+    "customer": "Al Marasem",
     "shift": "3",
     "machine": "RS01",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3727
   },
   {
-    "id": 3728,
     "workorder": "1264/26/04",
     "joborder": "1264/26/04/STD/1",
     "label_no": "1264/26/04/STD/15370",
@@ -70824,15 +70823,15 @@
     "drumno": "T-483",
     "length": 1175,
     "weight": 1230,
-    "customer": "-",
+    "customer": "Eland Cables",
     "shift": "1",
     "machine": "RS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3728
   },
   {
-    "id": 3729,
     "workorder": "1264/26/04",
     "joborder": "1264/26/04/STD/1",
     "label_no": "1264/26/04/STD/15731",
@@ -70842,16 +70841,16 @@
     "familyid": "LV",
     "drumno": "T-49",
     "length": 2240,
-    "weight": 235,
-    "customer": "-",
+    "weight": 2344,
+    "customer": "Eland Cables",
     "shift": "1",
     "machine": "RS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3729
   },
   {
-    "id": 3730,
     "workorder": "1264/26/04",
     "joborder": "1264/26/04/STD/1",
     "label_no": "1264/26/04/STD/15371",
@@ -70862,15 +70861,15 @@
     "drumno": "T-49",
     "length": 4060,
     "weight": 4249,
-    "customer": "-",
+    "customer": "Eland Cables",
     "shift": "2",
     "machine": "RS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد محمد مصطفي"
+    "operator": "احمد محمد مصطفي",
+    "id": 3730
   },
   {
-    "id": 3731,
     "workorder": "1264/26/04",
     "joborder": "1264/26/04/STD/1",
     "label_no": "1264/26/04/STD/15372",
@@ -70881,15 +70880,15 @@
     "drumno": "T-23",
     "length": 5200,
     "weight": 5441,
-    "customer": "-",
+    "customer": "Eland Cables",
     "shift": "2",
     "machine": "RS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد محمد مصطفي"
+    "operator": "احمد محمد مصطفي",
+    "id": 3731
   },
   {
-    "id": 3732,
     "workorder": "1264/26/04",
     "joborder": "1264/26/04/STD/1",
     "label_no": "1264/26/04/STD/15372",
@@ -70900,15 +70899,15 @@
     "drumno": "T-23",
     "length": 1100,
     "weight": 1152,
-    "customer": "-",
+    "customer": "Eland Cables",
     "shift": "3",
     "machine": "RS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3732
   },
   {
-    "id": 3733,
     "workorder": "1264/26/04",
     "joborder": "1264/26/04/STD/1",
     "label_no": "1264/26/04/STD/15373",
@@ -70919,15 +70918,15 @@
     "drumno": "T-10",
     "length": 6300,
     "weight": 6593,
-    "customer": "-",
+    "customer": "Eland Cables",
     "shift": "3",
     "machine": "RS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3733
   },
   {
-    "id": 3734,
     "workorder": "1264/26/04",
     "joborder": "1264/26/04/STD/1",
     "label_no": "1264/26/04/STD/15374",
@@ -70937,16 +70936,16 @@
     "familyid": "LV",
     "drumno": "Z-119",
     "length": 3150,
-    "weight": 32,
-    "customer": "-",
+    "weight": 3296,
+    "customer": "Eland Cables",
     "shift": "3",
     "machine": "RS02",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3734
   },
   {
-    "id": 3735,
     "workorder": "1348/26/10",
     "joborder": "1348/26/10/STD/1",
     "label_no": "1348/26/10/STD/5931",
@@ -70957,15 +70956,15 @@
     "drumno": "P-185636",
     "length": 43,
     "weight": 253,
-    "customer": "-",
+    "customer": "Hitachi Energy",
     "shift": "1",
     "machine": "RS03",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3735
   },
   {
-    "id": 3736,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/5932",
@@ -70975,16 +70974,16 @@
     "familyid": "LV",
     "drumno": "Z-120",
     "length": 5500,
-    "weight": 12447,
-    "customer": "-",
+    "weight": 12446,
+    "customer": "السويدي اليكتريك",
     "shift": "2",
     "machine": "RS03",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد اشرف حسين"
+    "operator": "محمد اشرف حسين",
+    "id": 3736
   },
   {
-    "id": 3737,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/5933",
@@ -70995,15 +70994,15 @@
     "drumno": "Z-117",
     "length": 3800,
     "weight": 8599,
-    "customer": "-",
+    "customer": "السويدي اليكتريك",
     "shift": "3",
     "machine": "RS03",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3737
   },
   {
-    "id": 3738,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/5932",
@@ -71013,16 +71012,16 @@
     "familyid": "LV",
     "drumno": "Z-120",
     "length": 2740,
-    "weight": 6201,
-    "customer": "-",
+    "weight": 6200,
+    "customer": "السويدي اليكتريك",
     "shift": "3",
     "machine": "RS03",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3738
   },
   {
-    "id": 3739,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/15430",
@@ -71032,16 +71031,16 @@
     "familyid": "LV",
     "drumno": "E-123",
     "length": 100,
-    "weight": 227,
-    "customer": "-",
+    "weight": 226,
+    "customer": "السويدي اليكتريك",
     "shift": "1",
     "machine": "RS04",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3739
   },
   {
-    "id": 3740,
     "workorder": "1830/26/01",
     "joborder": "1830/26/01/STD/1",
     "label_no": "1830/26/01/STD/15427",
@@ -71052,15 +71051,15 @@
     "drumno": "Z-173",
     "length": 250,
     "weight": 668,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS04",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3740
   },
   {
-    "id": 3741,
     "workorder": "1830/26/01",
     "joborder": "1830/26/01/STD/1",
     "label_no": "1830/26/01/STD/15428",
@@ -71071,15 +71070,15 @@
     "drumno": "E-18",
     "length": 2370,
     "weight": 6335,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS04",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "احمد عبده السيد"
+    "operator": "احمد عبده السيد",
+    "id": 3741
   },
   {
-    "id": 3742,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/15431",
@@ -71090,15 +71089,15 @@
     "drumno": "E-123",
     "length": 5050,
     "weight": 11428,
-    "customer": "-",
+    "customer": "السويدي اليكتريك",
     "shift": "2",
     "machine": "RS04",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد مجدي حسين"
+    "operator": "محمد مجدي حسين",
+    "id": 3742
   },
   {
-    "id": 3743,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/15432",
@@ -71108,16 +71107,16 @@
     "familyid": "LV",
     "drumno": "T-73",
     "length": 750,
-    "weight": 170,
-    "customer": "-",
+    "weight": 1697,
+    "customer": "السويدي اليكتريك",
     "shift": "2",
     "machine": "RS04",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمد مجدي حسين"
+    "operator": "محمد مجدي حسين",
+    "id": 3743
   },
   {
-    "id": 3744,
     "workorder": "1385/26/03",
     "joborder": "1385/26/03/STD/1",
     "label_no": "1385/26/03/STD/15432",
@@ -71128,15 +71127,15 @@
     "drumno": "T-73",
     "length": 6000,
     "weight": 13577,
-    "customer": "-",
+    "customer": "السويدي اليكتريك",
     "shift": "3",
     "machine": "RS04",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3744
   },
   {
-    "id": 3745,
     "workorder": "1560/26/15",
     "joborder": "1560/26/15/STD/1",
     "label_no": "1560/26/15/STD/26026",
@@ -71146,16 +71145,16 @@
     "familyid": "LV",
     "drumno": "C-60",
     "length": 1100,
-    "weight": 1477,
-    "customer": "-",
+    "weight": 625,
+    "customer": "Eland Cables",
     "shift": "1",
     "machine": "RS05",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حشمت عبدالجواد"
+    "operator": "محمود حشمت عبدالجواد",
+    "id": 3745
   },
   {
-    "id": 3746,
     "workorder": "1560/25/18",
     "joborder": "1560/25/18/STD/1",
     "label_no": "1560/25/18/STD/26025",
@@ -71166,15 +71165,15 @@
     "drumno": "P-47",
     "length": 3120,
     "weight": 4370,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS05",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حشمت عبدالجواد"
+    "operator": "محمود حشمت عبدالجواد",
+    "id": 3746
   },
   {
-    "id": 3747,
     "workorder": "1766/26/09",
     "joborder": "1766/26/09/STD/1",
     "label_no": "1766/26/09/STD/26024",
@@ -71184,16 +71183,16 @@
     "familyid": "LV",
     "drumno": "P-24",
     "length": -735.9,
-    "weight": -1036,
-    "customer": "-",
+    "weight": 0,
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS05",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حشمت عبدالجواد"
+    "operator": "محمود حشمت عبدالجواد",
+    "id": 3747
   },
   {
-    "id": 3748,
     "workorder": "1",
     "joborder": "1/STD/1",
     "label_no": "1/STD/26024",
@@ -71203,16 +71202,16 @@
     "familyid": "LV",
     "drumno": "P-24",
     "length": 971.7,
-    "weight": 1368,
+    "weight": 552,
     "customer": "-",
     "shift": "1",
     "machine": "RS05",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حشمت عبدالجواد"
+    "operator": "محمود حشمت عبدالجواد",
+    "id": 3748
   },
   {
-    "id": 3749,
     "workorder": "1385/26/05",
     "joborder": "1385/26/05/STD/1",
     "label_no": "1385/26/05/STD/26024",
@@ -71222,16 +71221,16 @@
     "familyid": "LV",
     "drumno": "P-24",
     "length": 2679.2,
-    "weight": 3773,
-    "customer": "-",
+    "weight": 3772,
+    "customer": "السويدي اليكتريك",
     "shift": "1",
     "machine": "RS05",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حشمت عبدالجواد"
+    "operator": "محمود حشمت عبدالجواد",
+    "id": 3749
   },
   {
-    "id": 3750,
     "workorder": "1560/25/15",
     "joborder": "1560/25/15/STD/1",
     "label_no": "1560/25/15/STD/26026",
@@ -71242,15 +71241,15 @@
     "drumno": "C-60",
     "length": 6900,
     "weight": 4591,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "RS05",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "يسري خليفة محمد"
+    "operator": "يسري خليفة محمد",
+    "id": 3750
   },
   {
-    "id": 3751,
     "workorder": "1463/26/01",
     "joborder": "1463/26/01/STD/1",
     "label_no": "1463/26/01/STD/26027",
@@ -71261,15 +71260,15 @@
     "drumno": "C-37",
     "length": 5810,
     "weight": 18605,
-    "customer": "-",
+    "customer": "Cleveland Cables Company",
     "shift": "3",
     "machine": "RS05",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3751
   },
   {
-    "id": 3752,
     "workorder": "1628/26/01",
     "joborder": "1628/26/01/STD/1",
     "label_no": "1628/26/01/STD/26933",
@@ -71280,15 +71279,15 @@
     "drumno": "T-28",
     "length": 800,
     "weight": 3766,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حشمت عبدالجواد"
+    "operator": "محمود حشمت عبدالجواد",
+    "id": 3752
   },
   {
-    "id": 3753,
     "workorder": "1857/26/02",
     "joborder": "1857/26/02/STD/1",
     "label_no": "1857/26/02/STD/26053",
@@ -71299,15 +71298,15 @@
     "drumno": "E-37",
     "length": 310,
     "weight": 1766,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "1",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "محمود حشمت عبدالجواد"
+    "operator": "محمود حشمت عبدالجواد",
+    "id": 3753
   },
   {
-    "id": 3754,
     "workorder": "1628/26/01",
     "joborder": "1628/26/01/STD/1",
     "label_no": "1628/26/01/STD/26933",
@@ -71318,15 +71317,15 @@
     "drumno": "T-28",
     "length": 250,
     "weight": 1177,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "شريف رمضان عبد العظيم"
+    "operator": "شريف رمضان عبد العظيم",
+    "id": 3754
   },
   {
-    "id": 3755,
     "workorder": "1628/26/01",
     "joborder": "1628/26/01/STD/1",
     "label_no": "1628/26/01/STD/26934",
@@ -71336,16 +71335,16 @@
     "familyid": "LV",
     "drumno": "T-107",
     "length": 1050,
-    "weight": 494,
-    "customer": "-",
+    "weight": 4942,
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "شريف رمضان عبد العظيم"
+    "operator": "شريف رمضان عبد العظيم",
+    "id": 3755
   },
   {
-    "id": 3756,
     "workorder": "1628/26/01",
     "joborder": "1628/26/01/STD/1",
     "label_no": "1628/26/01/STD/26935",
@@ -71356,15 +71355,15 @@
     "drumno": "ST-477",
     "length": 1100,
     "weight": 5178,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "2",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "شريف رمضان عبد العظيم"
+    "operator": "شريف رمضان عبد العظيم",
+    "id": 3756
   },
   {
-    "id": 3757,
     "workorder": "1993/26/07",
     "joborder": "1993/26/07/STD/1",
     "label_no": "1993/26/07/STD/26940",
@@ -71374,16 +71373,16 @@
     "familyid": "LV",
     "drumno": "Z-98",
     "length": 300,
-    "weight": 168,
-    "customer": "-",
+    "weight": 1690,
+    "customer": "Energya Cables",
     "shift": "3",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3757
   },
   {
-    "id": 3758,
     "workorder": "1835/26/01",
     "joborder": "1835/26/01/STD/1",
     "label_no": "1835/26/01/STD/26938",
@@ -71394,15 +71393,15 @@
     "drumno": "E-44",
     "length": 645,
     "weight": 3634,
-    "customer": "-",
+    "customer": "INSELL",
     "shift": "3",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3758
   },
   {
-    "id": 3759,
     "workorder": "1835/26/01",
     "joborder": "1835/26/01/STD/1",
     "label_no": "1835/26/01/STD/26939",
@@ -71412,16 +71411,16 @@
     "familyid": "LV",
     "drumno": "E-55",
     "length": 625,
-    "weight": 349,
-    "customer": "-",
+    "weight": 3521,
+    "customer": "INSELL",
     "shift": "3",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3759
   },
   {
-    "id": 3760,
     "workorder": "1884/26/01",
     "joborder": "1884/26/01/STD/1",
     "label_no": "1884/26/01/STD/26937",
@@ -71432,12 +71431,13 @@
     "drumno": "T-19",
     "length": 1180,
     "weight": 2066,
-    "customer": "-",
+    "customer": "Energya Cables",
     "shift": "3",
     "machine": "RS06",
     "dateIso": "2026-11-01",
     "dateDisplay": "01/11/2026",
-    "operator": "حازم حامد وهبه"
+    "operator": "حازم حامد وهبه",
+    "id": 3760
   },
   {
     "id": 3761,
